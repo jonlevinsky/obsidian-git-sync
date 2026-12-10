@@ -9,7 +9,7 @@ my_rating:
 playtime_hours: 1
 release_year: 2010
 cover_url: https://media.rawg.io/media/screenshots/6f4/6f473ae1a810ad2eff721b00a2d7173f.jpg
-date_added: 19.09.2026
+date_added: 23.10.2026
 tags: [hra]
 notes: 
 ---

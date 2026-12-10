@@ -9,7 +9,7 @@ my_rating:
 playtime_hours: 173
 release_year: 2006
 cover_url: https://media.rawg.io/media/games/3af/3af386b6e26be6741b711ae6215ef42f.jpg
-date_added: 19.09.2026
+date_added: 23.10.2026
 tags: [hra]
 notes: 
 ---
